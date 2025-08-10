@@ -31,7 +31,7 @@ Here are some ideas to get you started:
 ![React Query](https://img.shields.io/badge/ReactQuery-000000?logo=react) ![Redux Badge](https://img.shields.io/badge/Redux-%23764ABC.svg?logo=redux&logoColor=white) ![Redux Thunk](https://img.shields.io/badge/Redux_Thunk-764ABC?logo=redux&logoColor=white) ![Redux Saga](https://img.shields.io/badge/Redux_Saga-999999?logo=redux-saga&logoColor=white)
  ![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-black?logo=react) ![Three.js](https://img.shields.io/badge/Three.js-black?logo=three.js) ![Mongoose](https://img.shields.io/badge/Mongoose-880000?logo=mongodb&logoColor=white) ![Sass](https://img.shields.io/badge/Sass-CC6699?logo=sass&logoColor=white)
 
-![Python](https://img.shields.io/badge/python-3670A0?logo=python&logoColor=ffdd54) ![Flask](https://img.shields.io/badge/flask-%23000.svg?logo=flask&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?logo=python&logoColor=ffdd54) ![Flask](https://img.shields.io/badge/flask-%23000.svg?logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=fff)
 
 ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?logo=amazon-aws&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?logo=terraform&logoColor=white)
 
